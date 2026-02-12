@@ -1,0 +1,5 @@
+streamlit
+rembg
+pillow
+numpy<2.0
+onnxruntime
